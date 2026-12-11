@@ -1,26 +1,26 @@
 [
   {
     "full_name": "cardano-foundation/developer-portal",
-    "stargazers_count": 446,
-    "open_issues_count": 28,
+    "stargazers_count": 447,
+    "open_issues_count": 27,
     "forks_count": 1077
   },
   {
     "full_name": "hashicorp/terraform",
-    "stargazers_count": 50531,
-    "open_issues_count": 1941,
-    "forks_count": 10615
+    "stargazers_count": 50551,
+    "open_issues_count": 1946,
+    "forks_count": 10614
   },
   {
     "full_name": "forem/forem",
-    "stargazers_count": 22838,
+    "stargazers_count": 22844,
     "open_issues_count": 176,
-    "forks_count": 4208
+    "forks_count": 4210
   },
   {
     "full_name": "open-sauced/open-sauced",
     "stargazers_count": 946,
     "open_issues_count": 0,
-    "forks_count": 1176
+    "forks_count": 1175
   }
 ]
