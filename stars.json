@@ -2,30 +2,30 @@
   {
     "full_name": "andrewbakercloudscale/claude-burst",
     "stargazers_count": 19,
-    "open_issues_count": 2,
+    "open_issues_count": 5,
     "forks_count": 6
   },
   {
     "full_name": "ParthJadhav/app-store-screenshots",
-    "stargazers_count": 8320,
-    "open_issues_count": 2,
+    "stargazers_count": 8348,
+    "open_issues_count": 3,
     "forks_count": 590
   },
   {
     "full_name": "anomalyco/blood",
-    "stargazers_count": 2410,
-    "open_issues_count": 16,
-    "forks_count": 33
+    "stargazers_count": 2805,
+    "open_issues_count": 17,
+    "forks_count": 35
   },
   {
     "full_name": "Wilfred/difftastic",
-    "stargazers_count": 26400,
-    "open_issues_count": 300,
-    "forks_count": 569
+    "stargazers_count": 26423,
+    "open_issues_count": 304,
+    "forks_count": 574
   },
   {
     "full_name": "AdamMusa/werb",
-    "stargazers_count": 42,
+    "stargazers_count": 43,
     "open_issues_count": 0,
     "forks_count": 4
   },
@@ -37,15 +37,15 @@
   },
   {
     "full_name": "wesbos/snatch-cam",
-    "stargazers_count": 70,
+    "stargazers_count": 75,
     "open_issues_count": 0,
     "forks_count": 6
   },
   {
     "full_name": "os6/nocamera",
-    "stargazers_count": 475,
-    "open_issues_count": 8,
-    "forks_count": 28
+    "stargazers_count": 544,
+    "open_issues_count": 13,
+    "forks_count": 31
   },
   {
     "full_name": "d34ndev/sidekiq-limit_fetch",
@@ -73,21 +73,21 @@
   },
   {
     "full_name": "cloudflare/security-audit-skill",
-    "stargazers_count": 88640,
-    "open_issues_count": 29,
-    "forks_count": 6091
+    "stargazers_count": 89488,
+    "open_issues_count": 44,
+    "forks_count": 6172
   },
   {
     "full_name": "QwenLM/Qwen-SVG",
-    "stargazers_count": 3480,
+    "stargazers_count": 3819,
     "open_issues_count": 8,
-    "forks_count": 147
+    "forks_count": 181
   },
   {
     "full_name": "google/anneal",
-    "stargazers_count": 4712,
-    "open_issues_count": 567,
-    "forks_count": 156
+    "stargazers_count": 4810,
+    "open_issues_count": 561,
+    "forks_count": 163
   },
   {
     "full_name": "timhutton/MechanicalComputer",
@@ -97,15 +97,15 @@
   },
   {
     "full_name": "objective-see/OverSight",
-    "stargazers_count": 704,
+    "stargazers_count": 705,
     "open_issues_count": 44,
     "forks_count": 54
   },
   {
     "full_name": "anthropics/claude-plugins-official",
-    "stargazers_count": 50131,
-    "open_issues_count": 1380,
-    "forks_count": 5343
+    "stargazers_count": 50388,
+    "open_issues_count": 1395,
+    "forks_count": 5395
   },
   {
     "full_name": "VenusOne-Lee/popia-compliance",
@@ -115,67 +115,67 @@
   },
   {
     "full_name": "progrium/minipg",
-    "stargazers_count": 372,
+    "stargazers_count": 375,
     "open_issues_count": 2,
     "forks_count": 11
   },
   {
     "full_name": "jlruedab/clifr",
-    "stargazers_count": 53,
+    "stargazers_count": 56,
     "open_issues_count": 0,
-    "forks_count": 3
+    "forks_count": 4
   },
   {
     "full_name": "DioxusLabs/dioxus",
-    "stargazers_count": 40185,
-    "open_issues_count": 1020,
-    "forks_count": 2029
+    "stargazers_count": 40234,
+    "open_issues_count": 1028,
+    "forks_count": 2038
   },
   {
     "full_name": "sickn33/agentic-awesome-skills",
-    "stargazers_count": 51686,
+    "stargazers_count": 53772,
     "open_issues_count": 10,
-    "forks_count": 7541
+    "forks_count": 7732
   },
   {
     "full_name": "Raslin777/mgu-private-apps",
-    "stargazers_count": 9,
+    "stargazers_count": 10,
     "open_issues_count": 0,
     "forks_count": 0
   },
   {
     "full_name": "aws/aws-emulator",
-    "stargazers_count": 11054,
-    "open_issues_count": 632,
-    "forks_count": 624
+    "stargazers_count": 11101,
+    "open_issues_count": 602,
+    "forks_count": 629
   },
   {
     "full_name": "zizmorcore/zizmor",
-    "stargazers_count": 7342,
-    "open_issues_count": 180,
-    "forks_count": 305
+    "stargazers_count": 7370,
+    "open_issues_count": 186,
+    "forks_count": 309
   },
   {
     "full_name": "gulivan/worker755",
-    "stargazers_count": 267,
+    "stargazers_count": 268,
     "open_issues_count": 0,
     "forks_count": 12
   },
   {
     "full_name": "bilawalsidhu/gods-eye-view",
-    "stargazers_count": 69604,
-    "open_issues_count": 458,
-    "forks_count": 13879
+    "stargazers_count": 69947,
+    "open_issues_count": 420,
+    "forks_count": 13945
   },
   {
     "full_name": "wailsapp/wails",
-    "stargazers_count": 37380,
-    "open_issues_count": 454,
-    "forks_count": 1973
+    "stargazers_count": 37402,
+    "open_issues_count": 442,
+    "forks_count": 1981
   },
   {
     "full_name": "coldteadotai/pr-lens",
-    "stargazers_count": 2490,
+    "stargazers_count": 2499,
     "open_issues_count": 6,
     "forks_count": 107
   }
